@@ -13,6 +13,8 @@ REST API for **Koli**, a fleet and vehicle-workshop management platform used in 
 
 > Frontend: [garage-frontend](https://github.com/Clizco/garage-frontend) (React 19 + TypeScript + Vite)
 
+![Koli web app — vehicle feed](https://raw.githubusercontent.com/Clizco/garage-frontend/main/docs/screenshots/vehicles.webp)
+
 ---
 
 ## Features
